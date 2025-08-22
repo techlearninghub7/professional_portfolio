@@ -1,0 +1,8 @@
+.env
+app.py
+app1.py
+app2.py
+app3.py
+setup-env.ps1
+__pycache__/
+*.pyc

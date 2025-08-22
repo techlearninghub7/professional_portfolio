@@ -1,0 +1,131 @@
+Ashitesh Kumar					                                                                                                        +91-9823450575     ashiteshk@outlook.com        httpswww.linkedin.cominashitesh-kumar
+
+Experienced Java Application Maintenance and Support Specialist with 13+ years of expertise. Demonstrated leadership skills in building and guiding high-performing teams from the ground up, both locally and across the globe. Expert in delivering high-quality technical assistance, driving system optimization, and implementing effective problem-solving strategies to ensure the uninterrupted operation of mission-critical applications.
+
+EXECUTIVE SUMMARY
+
+
+•	Highly experienced and detail-oriented professional with comprehensive knowledge of Software Development Life Cycle (SDLC), Agile methodologies, and support frameworks.
+•	Advanced proficiency in JavaJ2EE, Spring MVC, Spring Boot, Restful Microservices, MongoDB, and OpenShift, with a strong focus on delivering high-quality, scalable solutions.
+•	Expert in providing meticulous end-to-end support for Java-based applications, possessing a deep understanding of application lifecycles and critical components.
+•	Skilled at troubleshooting, diagnosing, and resolving intricate technical challenges, including detailed log analysis, precise code debugging, and optimizing performance bottlenecks.
+•	Proven ability to strategically manage and prioritize incidents, ensuring swift resolution and minimizing impact on business operations.
+•	Collaborative leader with a track record of working seamlessly with cross-functional teams to deliver prompt and effective solutions in high-pressure environments.
+•	Dynamic team player recognized for coordinating effectively with development, testing, and infrastructure teams to ensure the flawless deployment and ongoing maintenance of Java applications.
+•	Highly organized, self-driven, and capable of working independently with minimal supervision, demonstrating proactive initiative and sound judgment.
+•	Quick to grasp and apply new technical concepts, leveraging them to enhance productivity and drive innovation.
+•	Inspirational leader and mentor with a talent for guiding and developing junior team members, fostering a positive and collaborative work environment.
+•	Exceptional analytical, problem-solving, and communication skills, with the ability to articulate complex technical information clearly and interact confidently with stakeholders at all levels.
+
+WORK EXPERIENCE
+
+	Senior Associate -Lead (Mar 2021 to Till Now)                                                                        
+TIAA GBS India – Pune, Maharashtra.
+
+	Associate-Sr. Support Analyst (Aug 2017 to Feb 2021)                                                                        
+TIAA GBS India – Pune, Maharashtra.
+
+	Sr. Technical Associate (June 2014 to Aug 2017)                                                                        
+Sears Holdings India – Pune, Maharashtra.
+
+	Support Engineer (Feb 2014 to May 2014)
+Ericsson India Pvt. Ltd. – Gurgaon Haryana (On Payroll of Magna InfoTech Ltd.)
+
+	Software Engineer (Jan 2011 to June 2013)                                                                        
+Logic Eastern India Pvt. Ltd - Noida U.P.
+
+	Software Trainee (July 2010 to Dec 2010)
+WinInd Technology Pvt. Ltd – Delhi.
+
+
+
+TECHNICAL PROFICIENCIES
+
+Programming & Scripting Language	 Java, J2EE, Angular 8
+Web Application Framework		 Spring MVC, Spring Boot, Restful Microservices, Kafka
+Database				 MySQL 6.0, MongoDB, Microsoft SQL.
+IDE & Tools				 Eclipse, ServiceNow, AutoSys, Dynatrace, Splunk, JIRA
+Version control				 GitHub
+Build Tool				 Maven, Jenkins, CI CD, CloudBees.
+Servers			 Apache Tomcat, JBoss, WebLogic.
+Platforms				 Windows, Linux Red Hat, UNIX, OpenShift.
+
+CURRENT RESPONSIBBITIES
+
+•	Lead the Service, Support, and Maintenance (L2 & L3) activities for multiple JavaJ2EE-based projects within Wealth Technology at TIAA India.
+•	Collaborate effectively with cross-functional teams, including Development, QA, Vendor, Infrastructure, and Product Owners, to address critical issues, implement patches, and deploy enhancements, ensuring a stable and high-performing application environment.
+•	Manage escalation processes, maintaining proactive communication with clients and stakeholders, and ensuring timely and satisfactory issue resolution.
+•	Oversee triaging of product and system issues, leading debugging, tracking, and resolution efforts by analyzing the root causes and their impact on hardware, network, or service operations and quality.
+•	Identify and implement process improvements and automation opportunities to streamline support procedures and reduce manual interventions.
+•	Direct production support tasks, including batch monitoring, Incident, Problem, and Change Management, application production builds and deployments, Disaster Recovery (DR) activities, and application health monitoring.
+•	Mentor and guide junior support engineers, sharing best practices, providing technical leadership, and fostering a collaborative learning environment within the team.
+•	Lead knowledge-sharing sessions, workshops, and training programs to enhance team members' technical skills and domain knowledge.
+
+PROFESSIONL PROJECT  
+
+Project#1-Account Opening & Trading 
+Client TIAA (Teachers Insurance and Annuity Association of America)
+Environment Java 8.0, Angualr8, Spring MVC, Spring Boot, Restful Microservices, Kafka, MongoDB, MS SQL Dynatrace, Splunk, AWSOpenshift.
+
+Description The TIAA Account Opening application is a responsive simple one page - one question Account Opening (AO) application process allows customers to easily open an account, save and continue their application, and submit their application directly to TIAA regardless of channel.
+
+Brokerage
+
+TIAA Brokerage, a division of TIAA Individual & Institutional Services (LLC, Member FINRA and SIPC), provides individual investors with the ability to invest in stocks, bonds, and thousands of mutual funds through a self-directed brokerage account. Participant can now consolidate their retail investment asset with the company they have come to trust for their retirement.
+
+Managed Account
+
+TIAA managed account offers client professional portfolio management, the ability to create a customized asset allocation and discretionary ongoing management. 
+
+
+Individual Retirement Account
+
+An IRA is an Individual Retirement Account that is either a tax-deferred or tax-free way of saving for retirement. There are many different types of account available within the world of IRAs, depending on the financial goals and situations of everyone.
+
+Project#2-Order Services Hub (OSH)
+Client Sears Holdings Corporation. 
+Environment Java 7.0, spring 4.0(Rest API), Hibernate 4.0, MQ, Maven, DB2, Informix, Oracle, Apache Solr, Kafka, UnixLinux, JBOSS EAP 6.0.
+Description OSH (Order Services Hub) is an intermediate system in between MSP portal and DOS (Distribution Operating System), EHDS (Enterprise Home Delivery System), etc. It is a bunch of APIs’ that are used by the MSP layers with MSP portal helps MSO agents to perform a variety of services from basic inquiry to maintenance.
+Project#3 -Day of Delivery Texting (DoDT)
+Client Sears Holdings Corporation. 
+Environment Java 7.0, Scala, Hibernate 4.0, Maven, MongoDB, ZooKeeper, Kafka, Spark, Log-stash, Elastic-Search, Vibes, UnixLinux.
+Description Day of Delivery Texting project focused on implementing new text message notifications on the day of delivery for all customers who opted in for text notifications related to their delivery order.
+Project#4 - Sears Purchase Order Management
+Client Sears Holding Corporation. 
+Environment Java EE 6, Spring MVC 4.1, Hibernate 4.3, jQuery 1.9, JBoss 7, Informix, DB2
+Description Purchase Order Maintenance provides the online user the ability to cancel, revise the ship date, and change the quantity on purchase orders that have been added by other systems.  The system separates the different purchase orders into Store, Distribution Center, and RSOS.  These order types are processed by different screens. Additionally, there are some reporting and summarization functions.
+Project#5 - Barcode Certification and Compliance
+Client Sears Holdings Corporation. 
+Environment Java EE 6, Struts 1.3, Spring 2.5, Hibernate 3, JavaScript, jQuery, JBoss 5.1, Restful Services, MySQL
+Description Barcode Application is web-based applications that will enable SHC execute in-house shipping label certification and compliance tasks.
+Project#6 - Vendor Report Card
+Client Sears Holdings Corporation. 
+Environment Java EE 6, Spring MVC 4.1, Hibernate 4.3, jQuery 1.9, JBoss 7, iText 5.4.0, Apache Log4j 1.2.8, Apache POI 3.9, Wildfly, Informix, DB2.
+Description The Vendor Management system is a central repository for vendor communications, performance information and non-compliance charges associated with the vendor’s ability to stick for the basic requirements for doing business. If any vendor fails on any KEY areas, business will generate the non-compliance charge to those VENDORS and the same will be communicated has a monthly REPORT CARD for each vendor with the unique REPORT#.
+Project#7 -Feature Delivery Platform
+Client AirTel Bharti India. 
+Environment JavaJ2ee, Spring 3.0, Hibernate 4.0, Memcached 1.4, Maven, PostgreSQL, UNIX, RHEL 6.2, JBOSS 7.1.
+Description FDP (Feature Delivery Platform) is a perceived to be a distributed application and would be highly available scalable and redundant.FDP is available across multiple channels namely USSDSMSC over SMPP and HTTP. It offers flexibility to allow subscribers to buy plansproducts from their account balance. Single platform to deliver Ericsson IN services for supporting almost all CS 5.0 UCIPACIP commands. It provides Flexi-recharge to allow different benefits via recharging from same voucher PIN.
+Project#8 -Subscriber Management System
+Client Logic Eastern (I) Pvt. Ltd.
+Environment JavaJ2EE Spring 3.0, Hibernate 4.0, Ehcache 2.4, JBOSS 6.0, JavaScript, and MySQL 6.0.
+Description Conditional Access System is Web based applications that include various modules (Subscriber Administration System, Applications (ECMG, EMMG, FingerPrinting, and Force Message), Administration, and Copy Protection).
+Project#9 - CAS-LE- (Conditional Access System-Logic Eastern)
+Client Logic Eastern (I) Pvt. Ltd.
+Environment Java, MySQL 6.0.
+Description CAS-LE- (Conditional Access System) is the product of Logic Eastern, console-based system to control subscriber access to broadcast services and events.
+
+
+SCHOLASTICS PROFILE	 
+
+	M.C.A. from J.S.S.A.T.E. NOIDA-62 (affiliated to U.P.T.U. Lucknow) U.P. in 2010.
+	B.Sc. (Computer Science) from University of Allahabad, Allahabad (U.P.) in 2007.
+	Higher Secondary from K.P. Inter College, Allahabad (U.P. Board) in 2003.
+	Secondary from M.R.S. Inter College, Allahabad (U.P. Board) in 2001. 
+
+
+DECLARATION		
+
+I hereby declare that the above written particulars are true to the best of my knowledge and belief.
+Date 
+Place 								                     Ashitesh Kumar
