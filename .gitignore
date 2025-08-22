@@ -6,3 +6,4 @@ app3.py
 setup-env.ps1
 __pycache__/
 *.pyc
+.venv/
